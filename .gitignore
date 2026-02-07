@@ -1,5 +1,7 @@
 # Extras
+.DS_Store
 models/*.keras
+assets/*.jpg
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
